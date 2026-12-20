@@ -8,6 +8,10 @@ around two goals: simplicity and customizability.
 We want to create a straightforward place to connect with friends
 and communities, with room to make the experience your own.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ChatAppEnterprise/.github/main/profile/assets/chat-preview.png" alt="ChatApp preview showing a direct conversation between Jessica and Adam" width="644">
+</p>
+
 ## About us
 
 We're Hugo and Jacob, two friends who met at university and started
@@ -56,7 +60,7 @@ screen sharing, file sharing, and greater customization.
 We share our progress, development updates, and public roadmap
 through our official website.
 
-[Visit our website](YOUR_WEBSITE_URL)
+<!-- Add the public website link here when available. -->
 
 ---
 
